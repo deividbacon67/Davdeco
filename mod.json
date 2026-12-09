@@ -1,0 +1,24 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"ios": "2.2091"
+	},
+	"id": "tunombre.davdeco",
+	"name": "Davdeco",
+	"version": "v1.1.0",
+	"developer": "TuNombre",
+	"description": "Pega en el editor objetos de decoración generados por una IA. Botón Davdeco para pegar y Clear para deshacer el último pegado.",
+	"tags": ["editor", "utility"],
+	"settings": {
+		"max-objects": {
+			"name": "Máximo de objetos por pegado",
+			"description": "Límite de seguridad para evitar lag o cuelgues en el editor.",
+			"type": "int",
+			"default": 500,
+			"min": 50,
+			"max": 2000
+		}
+	}
+}
